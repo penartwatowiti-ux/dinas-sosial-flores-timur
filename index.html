@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinas Sosial Kabupaten Flores Timur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Dinas Sosial FT</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-menu="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-menu="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#kontak" class="nav-link" data-menu="kontak">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="section-content">
+                <h1 class="hero-title">Selamat Datang</h1>
+                <p class="hero-subtitle">di Dinas Sosial Kabupaten Flores Timur</p>
+                <div class="hero-divider"></div>
+                <p class="hero-description">
+                    Kami melayani kebutuhan Anda dengan sepenuh hati dan dedikasi. 
+                    Sebagai lembaga sosial yang peduli, kami siap membantu masyarakat Flores Timur 
+                    dalam setiap kebutuhan sosial dan kesejahteraan.
+                </p>
+                <button class="btn-primary" onclick="document.querySelector('[data-menu=\"about\"]').click()">
+                    Pelajari Lebih Lanjut
+                </button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-content">
+                <h1 class="section-title">Tentang Kami</h1>
+                
+                <div class="about-description">
+                    <p>
+                        Dinas Sosial Kabupaten Flores Timur adalah instansi pemerintah yang berkomitmen 
+                        dalam meningkatkan kesejahteraan sosial masyarakat. Kami memiliki tugas dan fungsi 
+                        untuk menyelenggarakan kebijakan di bidang sosial, pemberdayaan masyarakat, 
+                        dan perlindungan sosial.
+                    </p>
+                </div>
+
+                <h2 class="subsection-title">Bidang-Bidang Kami</h2>
+                <div class="bidang-container">
+                    <div class="bidang-card">
+                        <div class="bidang-icon">👥</div>
+                        <h3>Perlindungan Sosial</h3>
+                        <p>Memberikan perlindungan kepada anak, lansia, dan penyandang disabilitas melalui berbagai program sosial.</p>
+                    </div>
+
+                    <div class="bidang-card">
+                        <div class="bidang-icon">🏘️</div>
+                        <h3>Pemberdayaan Masyarakat</h3>
+                        <p>Meningkatkan kapasitas dan kemandirian masyarakat melalui program pelatihan dan pendampingan.</p>
+                    </div>
+
+                    <div class="bidang-card">
+                        <div class="bidang-icon">💪</div>
+                        <h3>Penanganan Kemiskinan</h3>
+                        <p>Mengimplementasikan program-program untuk mengurangi kemiskinan dan meningkatkan kualitas hidup.</p>
+                    </div>
+
+                    <div class="bidang-card">
+                        <div class="bidang-icon">🤝</div>
+                        <h3>Kemitraan Sosial</h3>
+                        <p>Membangun kerjasama dengan berbagai stakeholder untuk memperkuat pelaksanaan program sosial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak" class="section">
+            <div class="section-content">
+                <h1 class="section-title">Hubungi Kami</h1>
+                
+                <p class="section-description">
+                    Kami siap melayani Anda. Hubungi kami melalui informasi kontak berikut:
+                </p>
+
+                <div class="kontak-container">
+                    <div class="kontak-card">
+                        <div class="kontak-icon">📍</div>
+                        <h3>Alamat</h3>
+                        <p>Jln. Kesehatan No. 45<br>Maumere, Flores Timur<br>Nusa Tenggara Timur 86100</p>
+                    </div>
+
+                    <div class="kontak-card">
+                        <div class="kontak-icon">📞</div>
+                        <h3>Telepon</h3>
+                        <p>
+                            Kantor: (0382) 2021234<br>
+                            Layanan: 1500 111<br>
+                            WhatsApp: +62 821-1234-5678
+                        </p>
+                    </div>
+
+                    <div class="kontak-card">
+                        <div class="kontak-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>
+                            info@dinassosialf.go.id<br>
+                            layanan@dinassosialf.go.id
+                        </p>
+                    </div>
+
+                    <div class="kontak-card">
+                        <div class="kontak-icon">🕐</div>
+                        <h3>Jam Kerja</h3>
+                        <p>
+                            Senin - Jumat: 08:00 - 16:00<br>
+                            Sabtu & Minggu: Tutup<br>
+                            Hari Libur: Tutup
+                        </p>
+                    </div>
+                </div>
+
+                <div class="kontak-form">
+                    <h2>Kirim Pesan Kepada Kami</h2>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Dinas Sosial Kabupaten Flores Timur. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
